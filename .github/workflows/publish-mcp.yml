@@ -1,0 +1,29 @@
+name: Publish to Official MCP Registry
+
+on:
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install mcp-publisher v1.8.68
+        run: |
+          set -euo pipefail
+          curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/download/v1.8.68/mcp-publisher_linux_amd64.tar.gz" -o /tmp/mcp-publisher.tar.gz
+          tar -xzf /tmp/mcp-publisher.tar.gz -C /tmp
+          chmod +x /tmp/mcp-publisher
+      - name: Validate server.json
+        run: /tmp/mcp-publisher validate server.json
+      - name: Wait for npm package availability
+        run: /tmp/mcp-publisher wait-for-npm --timeout 5m server.json
+      - name: Authenticate via GitHub OIDC and publish
+        run: |
+          set -euo pipefail
+          /tmp/mcp-publisher login github-oidc
+          /tmp/mcp-publisher publish --skip-existing server.json
