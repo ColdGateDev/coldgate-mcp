@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.coldgatedev/coldgate",
+  "name": "io.github.ColdGateDev/coldgate",
   "title": "Coldgate MCP Server",
   "description": "Local MCP server for Coldgate: verify tests, Postgres RLS migrations, receipts, and saves.",
   "version": "0.1.1",
