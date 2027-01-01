@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.coldgatedev/coldgate",
   "title": "Coldgate MCP Server",
-  "description": "Local stdio MCP server for Coldgate: verify test suites and PostgreSQL RLS migrations, inspect Stop-hook receipts and advisories, review confirmed saves, and inspect blocked diffs.",
-  "version": "0.1.0",
+  "description": "Local MCP server for Coldgate: verify tests, Postgres RLS migrations, receipts, and saves.",
+  "version": "0.1.1",
   "websiteUrl": "https://coldgate.dev/?utm_source=mcp_registry&utm_medium=organic&utm_campaign=directory&utm_content=server_json",
   "repository": {
     "url": "https://github.com/ColdGateDev/coldgate-mcp",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "coldgate",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       },
