@@ -3,7 +3,7 @@
   "name": "io.github.ColdGateDev/coldgate",
   "title": "Coldgate MCP Server",
   "description": "Local MCP server for Coldgate: verify tests, Postgres RLS migrations, receipts, and saves.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "websiteUrl": "https://coldgate.dev/?utm_source=mcp_registry&utm_medium=organic&utm_campaign=directory&utm_content=server_json",
   "repository": {
     "url": "https://github.com/ColdGateDev/coldgate-mcp",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "coldgate",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },
